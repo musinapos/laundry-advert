@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Laundry Room - PICK MY LAUNDRY UP!</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#eef3f8;color:#0a2a5a;padding-bottom:20px}
+.top{text-align:center;padding:20px 15px;background:#fff}
+.logo{width:140px;height:140px;border-radius:50%;border:4px solid #c9a227;object-fit:cover}
+h1{font-size:28px;margin:10px 0 2px}
+.tag{color:#c9a227;font-weight:bold;font-size:18px}
+.hero{background:#0a2a5a;color:#fff;padding:22px 15px;text-align:center}
+.hero h2{font-size:26px;line-height:1.2}
+.hero p{margin:10px 0;opacity:.95}
+.hero .slogan{background:#c9a227;color:#0a2a5a;display:inline-block;padding:8px 16px;border-radius:20px;font-weight:bold;margin-top:8px}
+.video-wrap{position:relative;background:#000;text-align:center}
+.video-wrap video{width:100%;max-height:420px;object-fit:cover;display:block}
+.sound-btn{position:absolute;bottom:15px;left:50%;transform:translateX(-50%);background:#c9a227;border:none;padding:12px 20px;border-radius:25px;font-weight:bold;font-size:16px;cursor:pointer}
+.music-box{text-align:center;background:#0a2a5a;color:#fff;padding:12px}
+.music-btn{padding:10px 16px;border-radius:20px;background:#c9a227;border:none;font-weight:bold;margin:5px;cursor:pointer}
+.voice-btn{padding:10px 16px;border-radius:20px;background:#25D366;border:none;font-weight:bold;margin:5px;color:#fff;cursor:pointer}
+.pickup-box{background:#fff3cd;border:2px dashed #c9a227;margin:15px;padding:16px;border-radius:12px;text-align:center}
+.services{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 15px 15px}
+.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.1);text-align:center;padding-bottom:12px}
+.card img{width:100%;height:110px;object-fit:cover;background:#ddd}
+.card h3{font-size:15px;margin:8px 0 4px}
+.card p{font-size:13px;padding:0 8px;color:#444}
+.card .pts{color:#c9a227;font-weight:bold;font-size:13px}
+.points-box{background:#fff;margin:0 15px 15px;padding:16px;border-radius:12px;text-align:center;border:2px solid #0a2a5a}
+.points-num{font-size:42px;font-weight:bold;color:#0a2a5a}
+.points-btn{background:#0a2a5a;color:#fff;border:none;padding:10px 14px;border-radius:20px;margin:5px;font-weight:bold;cursor:pointer}
+.hours{background:#0a2a5a;color:#fff;text-align:center;padding:18px 15px}
+.hours h3{color:#ffdd55;margin-bottom:6px}
+.qr{text-align:center;padding:15px;background:#fff;margin:0 15px 15px;border-radius:12px}
+.qr img{width:150px;height:150px;object-fit:contain;background:#eee}
+.buttons{position:sticky;bottom:0;background:#fff;padding:12px;display:flex;flex-direction:column;gap:10px;box-shadow:0 -2px 10px rgba(0,0,0,.15)}
+.btn{display:block;text-align:center;padding:14px;border-radius:30px;font-weight:bold;font-size:17px;text-decoration:none}
+.btn-pickup{background:#c9a227;color:#0a2a5a;font-size:19px}
+.btn-book{background:#0a2a5a;color:#fff}
+.btn-whatsapp{background:#25D366;color:#fff}
+.footer{text-align:center;font-size:12px;padding:12px;color:#666}
+</style>
+</head>
+<body>
+
+<!-- LOGO -->
+<div class="top">
+  <img class="logo" src="logo.jpg" alt="The Laundry Room">
+  <h1>The LAUNDRY ROOM</h1>
+  <div class="tag">Clean • Fresh • Care</div>
+  <p style="margin-top:8px">Fresh Clean & Classy<br>Wash • Dry • Fold • Iron • Walk In Today</p>
+</div>
+
+<!-- ADVERT HERO -->
+<div class="hero">
+  <h2>PICK MY<br>LAUNDRY UP!</h2>
+  <p>Don't carry it — We come to YOU!</p>
+  <div class="slogan">We Pick Up • We Wash • We Bring It Back Clean!</div>
+  <p style="margin-top:12px">THIS WEEK ONLY: Wash + Iron from R50 (was R60)<br>Pickup R20 in Musina • Free pickup over R200</p>
+</div>
+
+<!-- AUTOPLAY VIDEO - LIKE FACEBOOK AD -->
+<div class="video-wrap">
+  <!-- SAVE YOUR VIDEO AS advert.mp4 - FOR TESTING USE THE BIRTHDAY VIDEO -->
+  <video id="adVideo" autoplay muted loop playsinline>
+    <source src="advert.mp4" type="video/mp4">
+  </video>
+  <button onclick="unmuteVideo()" id="soundBtn" class="sound-btn">🔊 TAP FOR SOUND</button>
+</div>
+
+<!-- MUSIC + VOICE OVER -->
+<div class="music-box">
+  <p>🔊 Advert Sound — Press Play</p>
+  <audio id="music" loop><source src="music.mp3" type="audio/mpeg"></audio>
+  <button class="music-btn" onclick="playMusic()">▶️ PLAY MUSIC</button>
+  <button class="music-btn" onclick="stopMusic()">⏸️ STOP MUSIC</button>
+  <audio id="voice"><source src="voice.mp3" type="audio/mpeg"></audio>
+  <button class="voice-btn" onclick="document.getElementById('voice').play()">🎤 PLAY VOICE OVER</button>
+</div>
+
+<!-- PICKUP HOW IT WORKS -->
+<div class="pickup-box">
+  <h3>🚚 How Pickup Works</h3>
+  <p style="margin-top:6px">1. Press PICK MY LAUNDRY UP<br>2. Send your address on WhatsApp<br>3. We pick up → Wash → Bring it back clean!</p>
+</div>
+
+<!-- SERVICES + POINTS -->
+<div class="services">
+  <div class="card"><img src="wash.jpg"><h3>Wash Dry & Fold</h3><p>Fresh, folded & ready to go</p><p class="pts">R40 • Earn 10 Points</p></div>
+  <div class="card"><img src="iron.jpg"><h3>Ironing</h3><p>Crisp, wrinkle-free clothes</p><p class="pts">R60 • Earn 15 Points</p></div>
+  <div class="card"><img src="takkie.jpg"><h3>Alterations & Takkie Wash</h3><p>Sneaker deep clean + alterations</p><p class="pts">R80 • Earn 10 Points</p></div>
+  <div class="card"><img src="clean.jpg"><h3>Cleaning Services</h3><p>Residential • Commercial</p><p class="pts">From R150 • Earn 20 Points</p></div>
+  <div class="card"><img src="linen.jpg"><h3>Bed Linen</h3><p>Sheets • Duvets • Blankets</p><p class="pts">R100 • Earn 20 Points</p></div>
+  <div class="card"><img src="fold.jpg"><h3>Loyalty Reward</h3><p>100 Points = FREE Wash</p><p class="pts">⭐ Keep collecting!</p></div>
+</div>
+
+<!-- POINTS -->
+<div class="points-box">
+  <h3>⭐ MY POINTS</h3>
+  <div class="points-num"><span id="points">0</span></div>
+  <p>Points</p>
+  <p style="font-size:13px;margin:8px 0">50 Points = 10% OFF<br>100 Points = FREE Wash<br>After 5 washes = 10% OFF • 10th wash = 20% OFF</p>
+  <button class="points-btn" onclick="addPoints(10)">+ Wash (10 pts)</button>
+  <button class="points-btn" onclick="addPoints(15)">+ Wash + Iron (15 pts)</button>
+  <button class="points-btn" onclick="addPoints(20)">+ Blanket (20 pts)</button>
+  <p style="font-size:12px;margin-top:8px">Points are saved on your phone</p>
+</div>
+
+<!-- QR -->
+<div class="qr">
+  <h3>Scan to WhatsApp Us</h3>
+  <img src="qr.jpg" alt="Scan QR - Use REAL WhatsApp QR here">
+  <p style="font-size:13px">Or press WHATSAPP below</p>
+</div>
+
+<!-- HOURS -->
+<div class="hours">
+  <h3>TRADING HOURS</h3>
+  <p>Mon - Sat: 07h00 - 18h00<br>Sun & Holidays: 08h00 - 14h00</p>
+  <p style="margin-top:8px">📍 Musina — PUT REAL ADDRESS HERE</p>
+  <p>📞 079 378 1174</p>
+</div>
+
+<!-- BUTTONS -->
+<div class="buttons">
+  <a class="btn btn-pickup" href="https://wa.me/27793781174?text=Hi!%20PICK%20MY%20LAUNDRY%20UP!%20My%20address%20is%3A%20___%20I%20have%3A%20___%20bags">🚚 PICK MY LAUNDRY UP</a>
+  <a class="btn btn-book" href="https://wa.me/27793781174?text=Hi!%20I%20want%20to%20book%20a%20wash.%20Name%3A%20___%20Service%3A%20___">✨ BOOK A WASH NOW</a>
+  <a class="btn btn-whatsapp" href="https://wa.me/27793781174">💬 WHATSAPP — 079 378 1174</a>
+  <a class="btn btn-book" href="tel:+27793781174">📞 CALL NOW</a>
+</div>
+
+<div class="footer">The LAUNDRY ROOM • Clean • Fresh • Care • 079 378 1174<br>Made by Musina Powers POS</div>
+
+<script>
+let points = localStorage.getItem('laundryPoints') || 0;
+document.getElementById('points').innerText = points;
+function addPoints(n){
+  points = Number(points) + n;
+  localStorage.setItem('laundryPoints', points);
+  document.getElementById('points').innerText = points;
+  alert('Well done! You now have ' + points + ' points!');
+}
+function playMusic(){ document.getElementById('music').play(); }
+function stopMusic(){ document.getElementById('music').pause(); }
+function unmuteVideo(){
+  let v = document.getElementById('adVideo');
+  v.muted = false;
+  v.play();
+  document.getElementById('soundBtn').innerText = "🔊 SOUND ON";
+}
+</script>
+
+</body>
+</html>
