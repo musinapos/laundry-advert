@@ -3,170 +3,142 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Laundry Room - PICK MY LAUNDRY UP</title>
+<title>The Laundry Room - Fresh Clean & Classy</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#0a2a5a;color:#fff}
-.page{max-width:480px;margin:0 auto;background:#0a2a5a;overflow:hidden}
-
-/* TOP - EXACT LIKE POSTER */
-.top{background:#0a2a5a;padding:12px 12px 0;display:flex;gap:10px;align-items:center}
-.top img.logo{width:125px;height:125px;border-radius:50%;border:3px solid #fff;object-fit:cover;background:#fff}
-.top-right{flex:1;text-align:center}
-.top-right h1{font-size:22px;line-height:1;letter-spacing:1px}
-.top-right h1 span{font-size:12px;display:block;letter-spacing:4px;margin-top:3px}
-.top-right .fresh{margin-top:10px;font-size:18px;font-weight:bold}
-.top-right .fresh small{display:block;font-size:11px;font-weight:normal;margin-top:2px;opacity:.9}
-
-/* BANNER */
-.banner{background:#e8b91a;color:#0a2a5a;text-align:center;padding:10px 8px;font-weight:bold;font-size:13px;line-height:1.4}
-.banner span{font-size:11px;font-weight:normal}
-
-/* PICK UP BUTTON - TOP */
-.pickup-top{padding:12px;background:#0a2a5a}
-.pickup-top a{display:block;background:#c9a227;color:#0a2a5a;text-align:center;padding:14px;border-radius:30px;font-weight:bold;font-size:19px;text-decoration:none}
-
-/* VIDEO - AUTOPLAY LIKE FACEBOOK AD */
-.video-wrap{position:relative;background:#000}
-.video-wrap video{width:100%;display:block;max-height:380px;object-fit:cover}
-.sound-btn{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);background:#c9a227;border:none;padding:10px 18px;border-radius:20px;font-weight:bold;cursor:pointer}
-
-/* SERVICES GRID - EXACT LIKE POSTER */
-.services{padding:12px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.card{background:#fff;color:#0a2a5a;border-radius:12px;overflow:hidden;text-align:center;padding-bottom:8px}
-.card img{width:100%;height:105px;object-fit:cover;background:#ddd}
-.card h3{font-size:13px;margin:6px 4px 3px}
-.card p{font-size:11px;color:#444;padding:0 6px;line-height:1.3}
-.card .pts{color:#b8960a;font-weight:bold;margin-top:4px}
-
-/* LOCATION + QR */
-.info-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 12px 12px}
-.info-box{background:#fff;color:#0a2a5a;border-radius:12px;padding:12px;text-align:center}
-.info-box h3{font-size:13px;margin-bottom:6px}
-.info-box p{font-size:11px;line-height:1.4;color:#333}
-.info-box img.qr{width:90px;height:90px;object-fit:contain;background:#eee;border-radius:8px}
-.loyalty{background:#fff;color:#0a2a5a;border-radius:12px;padding:12px;margin:0 12px 12px}
-.loyalty h3{text-align:center;font-size:14px;color:#b8960a}
-.loyalty ul{margin:8px 0 0 18px;font-size:12px;line-height:1.6}
-.loyalty .gold{color:#b8960a;font-weight:bold}
-.points-box{background:#fff;color:#0a2a5a;border-radius:12px;padding:12px;margin:0 12px 12px;text-align:center}
-.points-box h3{font-size:14px}
-.points-num{font-size:38px;font-weight:bold}
-.points-btn{background:#0a2a5a;color:#fff;border:none;padding:9px 12px;border-radius:20px;margin:4px;font-weight:bold;cursor:pointer;font-size:12px}
-
-/* BOTTOM */
-.hours{padding:12px;text-align:center}
-.hours h3{color:#ffdd55}
-.hours p{font-size:13px;margin-top:6px;line-height:1.5}
-.buttons{position:sticky;bottom:0;background:#fff;padding:12px;display:flex;flex-direction:column;gap:10px}
-.btn{display:block;text-align:center;padding:14px;border-radius:30px;font-weight:bold;font-size:16px;text-decoration:none}
-.btn-pickup{background:#c9a227;color:#0a2a5a}
-.btn-call{background:#0a2a5a;color:#fff}
+body{background:#8fa8a0}
+.poster{max-width:520px;margin:0 auto;background:#dfe8e5;padding:0 12px 12px}
+.logo-wrap{text-align:center;padding-top:10px}
+.logo-wrap img{width:170px;height:170px;border-radius:50%;border:4px solid #fff;object-fit:cover;background:#fff}
+.top-card{background:#fff;border-radius:14px;display:flex;overflow:hidden;margin-top:-15px}
+.top-card img.left{width:48%;object-fit:cover}
+.top-right{padding:12px 10px;flex:1}
+.top-right h2{font-size:24px;color:#0a2a5a;line-height:1.1}
+.top-right .gold{color:#b8960a;font-weight:bold;font-size:13px;margin:4px 0}
+.top-right p{font-size:11px;color:#333;line-height:1.5}
+.pickup{display:block;background:#c9a227;color:#0a2a5a;text-align:center;padding:14px;border-radius:30px;font-weight:bold;font-size:19px;text-decoration:none;margin:12px 0}
+.video-wrap{position:relative;background:#000;border-radius:14px;overflow:hidden;margin-bottom:12px}
+.video-wrap video{width:100%;display:block;max-height:300px;object-fit:cover}
+.sound-btn{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);background:#c9a227;border:none;padding:10px 18px;border-radius:20px;font-weight:bold;cursor:pointer}
+.services-title{text-align:center;color:#b8960a;font-size:22px;margin:6px 0;text-decoration:underline}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.service-card{background:#fff;border-radius:12px;overflow:hidden;border:2px solid #0a2a5a}
+.service-card img{width:100%;height:170px;object-fit:cover}
+.service-card .label{background:#0a2a5a;color:#fff;text-align:center;padding:8px 6px}
+.service-card .label h3{font-size:13px;color:#ffdd55}
+.service-card .label p{font-size:11px;color:#fff}
+.info-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.info-box{background:#fff;border-radius:12px;padding:12px;text-align:center}
+.info-box h3{color:#b8960a;font-size:14px;margin-bottom:8px}
+.info-box img.qr{width:90px;height:90px;background:#eee;padding:4px;border-radius:8px}
+.info-box p{font-size:11px;color:#333;line-height:1.4;margin-top:6px}
+.loyalty-card{background:#0a2a5a;color:#fff;border-radius:10px;padding:10px;margin-top:8px;text-align:left}
+.loyalty-card p{font-size:11px!important;color:#fff!important;line-height:1.4}
+.hours-bar{background:#0a2a5a;border-radius:14px;padding:14px;text-align:center}
+.hours-bar h3{color:#ffdd55}
+.hours-bar p{color:#fff;font-weight:bold;margin:6px 0;font-size:14px}
+.btn-row{display:flex;gap:10px;margin-top:10px}
+.btn{flex:1;display:block;text-align:center;padding:12px 6px;border-radius:30px;font-weight:bold;font-size:14px;text-decoration:none}
+.btn-call{background:#0a2a5a;color:#fff;border:2px solid #fff}
 .btn-wa{background:#25D366;color:#fff}
-.footer{text-align:center;font-size:11px;padding:10px;color:#fff;opacity:.8}
+.points-num{font-size:32px;font-weight:bold;color:#0a2a5a}
+.points-btn{background:#0a2a5a;color:#fff;border:none;padding:8px 10px;border-radius:20px;margin:3px;font-weight:bold;cursor:pointer;font-size:12px}
 </style>
 </head>
 <body>
-<div class="page">
+<div class="poster">
 
-  <!-- TOP - LIKE POSTER -->
-  <div class="top">
-    <img class="logo" src="logo.jpg">
+  <!-- YOUR REAL LOGO FILE -->
+  <div class="logo-wrap"><img src="laundry-logo.jpg"></div>
+
+  <!-- TOP CARD - USES YOUR wash-fold.jpg AS LOUNGE/MAIN PHOTO -->
+  <div class="top-card">
+    <img class="left" src="wash-fold.jpg">
     <div class="top-right">
-      <h1>The LAUNDRY<br>ROOM <span>CLEAN • FRESH • CARE</span></h1>
-      <div class="fresh">Fresh Clean & Classy<small>Wash • Dry • Fold • Iron • Walk In Today</small></div>
+      <h2>Fresh Clean & Classy</h2>
+      <div class="gold">Wash • Dry • Fold • Iron • Walk In Today</div>
+      <p>Welcome to The Laundry Room — your trusted partner for premium laundry and cleaning services. We combine modern care with expert attention to detail, ensuring your clothes, linens, and home essentials are treated with the utmost care. Drop by today for fast, reliable, and classy service that leaves everything clean, fresh, and looking brand new.</p>
     </div>
   </div>
-  <div class="banner">WASH • DRY • FOLD • IRON • WALK IN TODAY<br><span>Fast • Reliable • Classy Service</span></div>
 
-  <!-- PICK UP BUTTON -->
-  <div class="pickup-top">
-    <a href="https://wa.me/27793781174?text=Hi!%20PICK%20MY%20LAUNDRY%20UP!%20My%20address%20is%3A%20___">🚚 PICK MY LAUNDRY UP</a>
-  </div>
+  <a class="pickup" href="https://wa.me/27793781174?text=Hi!%20PICK%20MY%20LAUNDRY%20UP!%20My%20address%20is%3A%20___">🚚 PICK MY LAUNDRY UP</a>
 
-  <!-- VIDEO -->
+  <!-- VIDEO - uses advert.mp4 if you upload it, otherwise shows special.jpg -->
   <div class="video-wrap">
-    <video id="adVideo" autoplay muted loop playsinline><source src="advert.mp4" type="video/mp4"></video>
+    <video id="adVideo" autoplay muted loop playsinline poster="special.jpg"><source src="advert.mp4"></video>
     <button class="sound-btn" id="soundBtn" onclick="unmuteVideo()">🔊 TAP FOR SOUND</button>
   </div>
 
-  <!-- MUSIC -->
-  <div style="text-align:center;padding:10px">
-    <audio id="music" loop><source src="music.mp3"></audio>
-    <button onclick="playMusic()" style="padding:8px 14px;border-radius:20px;background:#c9a227;border:none;font-weight:bold">▶️ PLAY MUSIC</button>
-    <button onclick="stopMusic()" style="padding:8px 14px;border-radius:20px;background:#fff;border:none;font-weight:bold">⏸️ STOP</button>
-    <audio id="voice"><source src="voice.mp3"></audio>
-    <button onclick="document.getElementById('voice').play()" style="padding:8px 14px;border-radius:20px;background:#25D366;border:none;font-weight:bold;color:#fff">🎤 VOICE OVER</button>
+  <div class="services-title">OUR SERVICES</div>
+
+  <div class="grid2">
+    <div class="service-card">
+      <img src="wash-fold.jpg">
+      <div class="label"><h3>Wash Dry & Fold</h3><p>Fresh, clean folded towels & garments</p></div>
+    </div>
+    <div class="service-card">
+      <img src="special.jpg">
+      <div class="label"><h3>Ironing</h3><p>Professional ironing, crisp & wrinkle-free</p></div>
+    </div>
+  </div>
+  <div class="grid2">
+    <div class="service-card">
+      <img src="wash-fold.jpg">
+      <div class="label"><h3>Alterations & Takkie Wash</h3><p>Clothing alterations • Sneaker deep cleaning</p></div>
+    </div>
+    <div class="service-card">
+      <img src="special.jpg">
+      <div class="label"><h3>Cleaning Services</h3><p>Residential • Commercial • Specialized</p></div>
+    </div>
   </div>
 
-  <!-- SERVICES - LIKE POSTER -->
-  <div class="services">
-    <div class="card"><img src="wash.jpg"><h3>WASH DRY & FOLD</h3><p>Fresh, clean folded towels & garments, ready to go</p><p class="pts">R40 • 10 Points</p></div>
-    <div class="card"><img src="iron.jpg"><h3>IRONING</h3><p>Professional ironing for crisp, wrinkle-free clothes</p><p class="pts">R60 • 15 Points</p></div>
-    <div class="card"><img src="takkie.jpg"><h3>ALTERATIONS & TAKKIE WASH</h3><p>Clothing alterations • Sneaker & takkie deep cleaning</p><p class="pts">R80 • 10 Points</p></div>
-    <div class="card"><img src="clean.jpg"><h3>CLEANING SERVICES</h3><p>Residential • Commercial • Specialized cleaning</p><p class="pts">From R150 • 20 Points</p></div>
-    <div class="card"><img src="linen.jpg"><h3>BED LINEN SERVICE</h3><p>Sheets • Duvets • Pillows • Blankets</p><p class="pts">R100 • 20 Points</p></div>
-    <div class="card"><img src="fold.jpg"><h3>LOYALTY POINTS</h3><p>1 wash = 10 points. 100 points = Reward!</p><p class="pts">⭐ Keep Collecting</p></div>
-  </div>
-
-  <!-- LOCATION + QR - LIKE POSTER -->
   <div class="info-row">
     <div class="info-box">
-      <h3>📍 LOCATION</h3>
-      <p><b>123 Clean Street</b><br>Braamfontein, Johannesburg<br><span style="color:red">CHANGE TO MUSINA ADDRESS</span></p>
-      <p style="margin-top:8px"><b>TRADING HOURS</b><br>Mon - Sat: 07h00 - 18h00<br>Sun: 08h00 - 14h00</p>
+      <h3>LOCATION & QR CODE</h3>
+      <!-- QR - upload your real QR as qr.jpg, for now uses logo -->
+      <img class="qr" src="laundry-logo.jpg">
+      <p><b>Scan to Chat & Find Us</b><br>Scan to message us on WhatsApp</p>
+      <p>📍 123 Clean Street, Braamfontein, Johannesburg<br><span style="color:red">CHANGE TO MUSINA</span></p>
     </div>
     <div class="info-box">
-      <h3>SCAN QR TO WHATSAPP</h3>
-      <img class="qr" src="qr.jpg">
-      <p>Scan this QR to chat on WhatsApp<br><b>Use REAL QR here</b></p>
+      <h3>REGULAR CLIENTS DISCOUNT</h3>
+      <p style="text-align:left">✓ 10% off after 5 washes<br>✓ 20% off on your 10th wash<br>✓ Exclusive monthly offers</p>
     </div>
   </div>
 
-  <!-- LOYALTY -->
-  <div class="loyalty">
-    <h3>⭐ REGULAR CLIENTS DISCOUNT</h3>
-    <ul>
-      <li><span class="gold">10% OFF</span> after 5 washes</li>
-      <li><span class="gold">20% OFF</span> on your 10th wash</li>
-      <li>Exclusive monthly offers for loyal customers</li>
-    </ul>
+  <div class="info-row">
+    <div class="info-box">
+      <h3>WASH TO EARN POINTS</h3>
+      <div class="loyalty-card">
+        <h4>LOYALTY POINTS CARD ✨</h4>
+        <p>Earn points every wash<br>1 wash = 10 points<br>Redeem 100 points for a Nando's Meal!</p>
+      </div>
+      <div class="points-num"><span id="points">0</span> Points</div>
+      <button class="points-btn" onclick="addPoints(10)">+ Wash (10)</button>
+      <button class="points-btn" onclick="addPoints(15)">+ Wash+Iron (15)</button>
+      <button class="points-btn" onclick="addPoints(20)">+ Blanket (20)</button>
+    </div>
+    <div class="service-card">
+      <img src="special.jpg">
+      <div class="label"><h3>Bed Linen Service</h3><p>Sheets • Duvets • Pillows • Blankets</p></div>
+    </div>
   </div>
 
-  <!-- POINTS -->
-  <div class="points-box">
-    <h3>⭐ WASH TO EARN POINTS</h3>
-    <div class="points-num"><span id="points">0</span></div>
-    <p>Points • 50 Points = 10% OFF • 100 Points = FREE Wash</p>
-    <button class="points-btn" onclick="addPoints(10)">+ Wash (10)</button>
-    <button class="points-btn" onclick="addPoints(15)">+ Wash+Iron (15)</button>
-    <button class="points-btn" onclick="addPoints(20)">+ Blanket (20)</button>
-  </div>
-
-  <!-- HOURS -->
-  <div class="hours">
+  <div class="hours-bar">
     <h3>TRADING HOURS</h3>
-    <p>Mon - Sat: 07h00 - 18h00<br>Sun & Holidays: 08h00 - 14h00</p>
+    <p>Mon-Sat 07h00-18h00 • Sun & Holidays 08h00-14h00</p>
+    <div class="btn-row">
+      <a class="btn btn-call" href="tel:+27793781174">📞 CALL NOW<br>079 378 1174</a>
+      <a class="btn btn-wa" href="https://wa.me/27793781174">💬 WHATSAPP</a>
+    </div>
+    <a href="https://wa.me/27793781174?text=Hi!%20I%20want%20to%20book%20a%20wash" style="display:block;background:#c9a227;color:#0a2a5a;padding:12px;border-radius:30px;font-weight:bold;text-decoration:none;margin-top:10px">✨ BOOK A WASH NOW</a>
   </div>
-
-  <!-- BUTTONS -->
-  <div class="buttons">
-    <a class="btn btn-pickup" href="https://wa.me/27793781174?text=Hi!%20PICK%20MY%20LAUNDRY%20UP!%20My%20address%20is%3A%20___">🚚 PICK MY LAUNDRY UP</a>
-    <a class="btn btn-book" style="background:#0a2a5a;color:#fff" href="https://wa.me/27793781174?text=Hi!%20I%20want%20to%20book%20a%20wash">✨ BOOK A WASH NOW</a>
-    <a class="btn btn-call" href="tel:+27793781174">📞 CALL NOW — 079 378 1174</a>
-    <a class="btn btn-wa" href="https://wa.me/27793781174">💬 WHATSAPP</a>
-  </div>
-
-  <div class="footer">The LAUNDRY ROOM • Clean • Fresh • Care • 079 378 1174<br>Made by Musina Powers POS</div>
 
 </div>
-
 <script>
 let points = localStorage.getItem('laundryPoints') || 0;
 document.getElementById('points').innerText = points;
 function addPoints(n){ points = Number(points)+n; localStorage.setItem('laundryPoints', points); document.getElementById('points').innerText = points; alert('Well done! You now have '+points+' points!'); }
-function playMusic(){ document.getElementById('music').play(); }
-function stopMusic(){ document.getElementById('music').pause(); }
 function unmuteVideo(){ let v=document.getElementById('adVideo'); v.muted=false; v.play(); document.getElementById('soundBtn').innerText="🔊 SOUND ON"; }
 </script>
 </body>
