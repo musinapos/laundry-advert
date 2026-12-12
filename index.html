@@ -3,115 +3,83 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Laundry Room Musina - Fresh Clean & Classy</title>
+<title>The Laundry Room Musina</title>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',Arial,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
 body{
-  /* YOUR ORIGINAL NATURE BACKGROUND - BACK! */
-  background: linear-gradient(180deg,rgba(214,234,217,.85) 0%, rgba(168,213,162,.85) 40%, rgba(127,176,105,.90) 100%), url('nature.jpg');
-  background-size:cover;
-  background-position:center;
-  background-attachment:fixed;
+  background:url('nature.jpg') center/cover fixed;
+  background-color:#d6ead9;
 }
-.poster{max-width:520px;margin:0 auto;padding:0 14px 100px}
-.top-area{text-align:center;padding:16px 0 8px}
-.logo-wrap img{width:150px;height:150px;border-radius:50%;border:5px solid #fff;object-fit:cover;box-shadow:0 10px 25px rgba(0,0,0,.35)}
-.classy-badge{display:inline-block;margin-top:10px;background:#fff;padding:8px 22px;border-radius:20px;font-family:'Bebas Neue',sans-serif;letter-spacing:2px;font-size:19px;color:#0a2a5a;border:2px solid #c9a227;font-weight:bold}
-.hero{border-radius:20px;overflow:hidden;margin-top:14px;position:relative;border:3px solid #fff;box-shadow:0 10px 25px rgba(0,0,0,.3)}
-.hero img{width:100%;height:280px;object-fit:cover;display:block}
-.hero-text{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;padding:40px 16px 16px;text-align:left}
-.hero-text h1{font-family:'Bebas Neue',sans-serif;font-size:48px;line-height:0.9;letter-spacing:1px}
-.hero-text p{font-size:13px;margin-top:6px;font-weight:700}
-.hero-text b{color:#ffdd55}
-.pickup{display:block;background:linear-gradient(#ffe45c,#c9a227);color:#0a2a5a;text-align:center;padding:22px 10px;border-radius:35px;font-weight:900;font-size:21px;text-decoration:none;margin:18px 0;box-shadow:0 10px 22px rgba(0,0,0,.40);border:4px solid #fff;position:relative;overflow:hidden}
-.sticky-wa{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);width:calc(100% - 28px);max-width:492px;background:linear-gradient(#2be36b,#25D366);color:#fff;text-align:center;padding:20px;border-radius:35px;font-weight:900;font-size:18px;text-decoration:none;box-shadow:0 12px 28px rgba(0,0,0,.45);border:3px solid #fff;z-index:99;overflow:hidden}
-.btn{flex:1;display:block;text-align:center;padding:16px 6px;border-radius:30px;font-weight:900;font-size:15px;text-decoration:none;border:3px solid #fff;box-shadow:0 8px 16px rgba(0,0,0,.3);position:relative;overflow:hidden}
+.poster{max-width:540px;margin:0 auto;padding:0 12px 100px;position:relative}
+.logo-top{text-align:center;padding:14px 0 0;position:relative;z-index:2}
+.logo-top img{width:175px;height:175px;border-radius:50%;border:5px solid #fff;object-fit:cover;box-shadow:0 12px 25px rgba(0,0,0,.4);background:#fff}
+.main-card{background:rgba(240,246,242,.92);border-radius:22px;padding:14px;margin-top:-35px;padding-top:45px;border:3px solid #fff;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:12px}
+.hero img{width:100%;height:190px;object-fit:cover;border-radius:14px;border:2px solid #fff;box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.hero h1{font-family:'Bebas Neue',sans-serif;font-size:38px;line-height:.9;color:#0a2a5a}
+.hero h2{font-size:15px;color:#b8960a;margin:4px 0}
+.hero p{font-size:11px;line-height:1.5;color:#333}
+.section-title{text-align:center;font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:2px;color:#b8960a;margin:16px 0 10px;text-decoration:underline}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.service{background:#fff;border-radius:16px;overflow:hidden;border:3px solid #0a2a5a;box-shadow:0 10px 22px rgba(0,0,0,.3)}
+.service img{width:100%;height:150px;object-fit:cover;display:block}
+.service .txt{background:#0a2a5a;color:#fff;text-align:center;padding:10px 6px}
+.service .txt h3{font-family:'Bebas Neue',sans-serif;font-size:19px;letter-spacing:1px;color:#ffdd55}
+.service .txt p{font-size:11px;line-height:1.4}
+.info{background:rgba(255,255,255,.75);border-radius:16px;padding:14px;border:2px solid #fff;box-shadow:0 8px 18px rgba(0,0,0,.2);text-align:center}
+.info h3{font-family:'Bebas Neue',sans-serif;color:#8a6d00;font-size:20px;letter-spacing:1px}
+.info img.qr{width:105px;height:105px;background:#fff;padding:6px;border-radius:10px;margin:8px 0}
+.loyalty{background:#0a2a5a;color:#fff;border-radius:12px;padding:12px;text-align:left;margin-top:8px}
+.loyalty b{color:#ffdd55}
+.pickup{display:block;background:linear-gradient(#ffe45c,#c9a227);color:#0a2a5a;text-align:center;padding:18px;border-radius:35px;font-weight:900;font-size:19px;text-decoration:none;margin:14px 0;box-shadow:0 10px 22px rgba(0,0,0,.4);border:4px solid #fff;position:relative;overflow:hidden}
+.hours{background:#0a2a5a;border-radius:16px;padding:18px;text-align:center;border:2px solid #c9a227}
+.hours h3{color:#ffdd55;font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:2px}
+.hours p{color:#fff;font-weight:700;margin:8px 0}
+.btn-row{display:flex;gap:10px}
+.btn{flex:1;display:block;text-align:center;padding:14px;border-radius:30px;font-weight:900;text-decoration:none;border:3px solid #fff;position:relative;overflow:hidden}
 .btn-call{background:#0a2a5a;color:#fff}
 .btn-wa{background:#25D366;color:#fff}
-.points-btn{background:#0a2a5a;color:#fff;border:none;padding:12px 14px;border-radius:25px;margin:4px;font-weight:900;font-size:13px;box-shadow:0 5px 10px rgba(0,0,0,.3);position:relative;overflow:hidden}
-.pickup::after, .sticky-wa::after, .btn::after, .points-btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg, transparent, rgba(255,255,255,.9), transparent);transform:skewX(-20deg);animation:shine 3.5s ease-in-out infinite}
+.pickup::after,.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.9),transparent);transform:skewX(-20deg);animation:shine 3.5s infinite}
 @keyframes shine{0%{left:-80%}50%{left:130%}100%{left:130%}}
-.services-title{text-align:center;color:#fff;font-family:'Bebas Neue',sans-serif;letter-spacing:2px;font-size:26px;margin:10px 0;background:#0a2a5a;padding:14px;border-radius:30px;border:2px solid #c9a227}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
-.card{background:#fff;border-radius:20px;border:3px solid #c9a227;box-shadow:0 12px 28px rgba(0,0,0,.30);overflow:hidden}
-.service-card img{width:100%;height:200px;object-fit:cover;display:block}
-.service-card .label{padding:16px 10px;text-align:center}
-.service-card .label h3{font-size:18px;color:#0a2a5a;font-family:'Bebas Neue',sans-serif;letter-spacing:1px;line-height:1}
-.service-card .label p{font-size:12px;color:#555;margin:6px 0;line-height:1.4}
-.price{color:#b8960a;font-weight:900;font-size:17px;margin-top:4px;background:#fff8d6;padding:5px 10px;border-radius:20px;display:inline-block;border:1px solid #c9a227}
-.info-box{padding:16px;text-align:center}
-.info-box h3{color:#b8960a;font-size:16px;margin-bottom:8px;font-family:'Bebas Neue',sans-serif;letter-spacing:1px}
-.loyalty-card{background:#0a2a5a;color:#fff;border-radius:12px;padding:12px;margin-top:8px;text-align:left;border:2px solid #c9a227}
-.loyalty-card p{font-size:11px!important;color:#fff!important}
-.points-num{font-size:34px;font-weight:900;color:#0a2a5a}
-.hours-bar{background:#0a2a5a;border-radius:16px;padding:18px;text-align:center;border:2px solid #c9a227}
-.hours-bar h3{color:#ffdd55;font-family:'Bebas Neue',sans-serif;letter-spacing:2px;font-size:22px}
-.hours-bar p{color:#fff;font-weight:bold;margin:8px 0;font-size:14px}
-.btn-row{display:flex;gap:10px;margin-top:12px}
-.credit{background:#fff;text-align:center;padding:12px;border-radius:16px;margin-top:12px;border:2px solid #c9a227}
+.footer{background:#0a2a5a;color:#fff;text-align:center;padding:12px;border-radius:16px;margin-top:12px;font-weight:700;font-size:13px}
+.sticky{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);width:calc(100% - 28px);max-width:512px;background:linear-gradient(#2be36b,#25D366);color:#fff;text-align:center;padding:18px;border-radius:35px;font-weight:900;text-decoration:none;box-shadow:0 12px 28px rgba(0,0,0,.45);border:3px solid #fff;z-index:99}
 </style>
 </head>
 <body>
 <div class="poster">
-  <div class="top-area">
-    <div class="logo-wrap"><img src="laundry-logo.jpg" alt="The Laundry Room Logo"></div>
-    <div><span class="classy-badge">✨ FRESH • CLEAN • CLASSY ✨</span></div>
-  </div>
-
-  <div class="hero">
-    <img src="wash-fold.jpg" alt="Fresh Laundry HD">
-    <div class="hero-text"><h1>DIRTY TODAY?<br>CLEAN TOMORROW.</h1><p>WE WASH. WE FOLD. WE DELIVER. <b>MUSINA</b></p></div>
-  </div>
-
-  <a class="pickup" href="https://wa.me/27793781174?text=Hi!%20PICK%20MY%20LAUNDRY%20UP!%20My%20address%20is%3A%20___">🚚 PICK MY LAUNDRY UP — NOW</a>
-
-  <div class="services-title">PICK YOUR WASH 🔥</div>
-
-  <div class="grid2">
-    <div class="card service-card"><img src="wash-fold.jpg"><div class="label"><h3>WASH, DRY & FOLD</h3><p>Drop it dirty. Pick it fresh.</p><div class="price">From R85 / Load</div></div></div>
-    <div class="card service-card"><img src="ironing.jpg"><div class="label"><h3>IRONING</h3><p>Sharp. Crisp. No wrinkles.</p><div class="price">From R45</div></div></div>
-  </div>
-  <div class="grid2">
-    <div class="card service-card"><img src="takkie.jpg"><div class="label"><h3>TAKKIE WASH</h3><p>Your kicks, brand new again.</p><div class="price">From R120 / Pair</div></div></div>
-    <div class="card service-card"><img src="cleaning.jpg"><div class="label"><h3>HOUSE CLEANING</h3><p>We clean. You chill.</p><div class="price">Get Quote</div></div></div>
-  </div>
-  <div class="grid2">
-    <div class="card service-card"><img src="bedding.jpg"><div class="label"><h3>BED LINEN</h3><p>Sleep fresh tonight.</p><div class="price">From R150</div></div></div>
-    <div class="card service-card"><img src="alterations.jpg"><div class="label"><h3>ALTERATIONS</h3><p>Too big? Too long? We fix it.</p><div class="price">From R60</div></div></div>
-  </div>
-
-  <div class="grid2">
-    <div class="card info-box">
-      <h3>SCAN. CHAT. DONE.</h3>
-      <a href="https://wa.me/27793781174?text=Hi!%20I%20saw%20your%20advert!"><img src="qr.jpg" style="width:110px;height:110px;background:#fff;padding:6px;border-radius:12px;border:3px solid #c9a227"></a>
-      <p style="font-size:11px;margin-top:6px"><b>📍 MUSINA, LIMPOPO</b><br>Mon-Sat 07h00-18h00 • Sun 08h00-14h00</p>
+  <div class="logo-top"><img src="laundry-logo.jpg"></div>
+  <div class="main-card">
+    <div class="hero">
+      <img src="wash-fold.jpg">
+      <div><h1>FRESH CLEAN & CLASSY</h1><h2>Wash • Dry • Fold • Iron • Walk In Today</h2><p>DIRTY TODAY? CLEAN TOMORROW. We wash. We fold. We deliver. MUSINA — Fast, reliable, classy service that leaves everything fresh, clean, and ready to go.</p></div>
     </div>
-    <div class="card info-box">
-      <h3>WASH = WIN</h3>
-      <div class="loyalty-card"><h4>LOYALTY POINTS ✨</h4><p>1 wash = 10 points<br>100 points = FREE Nando's!</p></div>
-      <div class="points-num"><span id="points">0</span> Points</div>
-      <button class="points-btn" onclick="addPoints(10)">+ Wash (10)</button>
-      <button class="points-btn" onclick="addPoints(15)">+ Wash+Iron (15)</button>
-    </div>
-  </div>
 
-  <div class="hours-bar">
-    <h3>WE OPEN NOW</h3>
-    <p>Mon-Sat 07h00-18h00 • Sun 08h00-14h00</p>
-    <div class="btn-row">
-      <a class="btn btn-call" href="tel:+27793781174">📞 CALL NOW</a>
-      <a class="btn btn-wa" href="https://wa.me/27793781174">💬 WHATSAPP</a>
-    </div>
-  </div>
+    <a class="pickup" href="https://wa.me/27793781174?text=Hi!%20PICK%20MY%20LAUNDRY%20UP!">🚚 PICK MY LAUNDRY UP — NOW</a>
 
-  <div class="credit"><b>Made By Musina Powers POS</b><br><span style="font-size:12px">We Make Adverts That Sell • 079 378 1174</span></div>
+    <div class="section-title">OUR SERVICES</div>
+    <div class="grid2">
+      <div class="service"><img src="wash-fold.jpg"><div class="txt"><h3>WASH, DRY & FOLD</h3><p>Drop it dirty. Pick it fresh. Towels & garments, ready to go.</p></div></div>
+      <div class="service"><img src="ironing.jpg"><div class="txt"><h3>IRONING</h3><p>Sharp. Crisp. No wrinkles. Look fresh every day.</p></div></div>
+      <div class="service"><img src="takkie.jpg"><div class="txt"><h3>ALTERATIONS & TAKKIE WASH</h3><p>Too big? We fix it. Your kicks, brand new again.</p></div></div>
+      <div class="service"><img src="cleaning.jpg"><div class="txt"><h3>CLEANING SERVICES</h3><p>We clean. You chill. Residential • Commercial</p></div></div>
+    </div>
+
+    <div class="grid2" style="margin-top:12px">
+      <div class="info"><h3>LOCATION & QR CODE</h3><a href="https://wa.me/27793781174"><img class="qr" src="qr.jpg"></a><p><b>Scan to Chat & Find Us</b><br><span style="font-size:11px">Scan to message us on WhatsApp</span><br>📍 123 Clean Street, Braamfontein, Johannesburg</p></div>
+      <div class="info"><h3>REGULAR CLIENTS DISCOUNT</h3><div style="background:#fff;padding:10px;border-radius:10px;text-align:left;font-size:12px;margin-top:8px">✅ <b>Loyalty Discount for Regulars</b><br><br>• 10% off after 5 washes<br>• 20% off on your 10th wash<br>• Exclusive monthly offers</div></div>
+    </div>
+
+    <div class="grid2" style="margin-top:12px">
+      <div class="info"><h3>WASH TO EARN POINTS</h3><div class="loyalty"><b>LOYALTY POINTS CARD ✨</b><br><span style="font-size:12px">1 wash = 10 points<br>Redeem 100 points for a Nando's Meal!</span></div><p style="font-size:11px;margin-top:6px">Collect points on every order.</p><div style="font-size:28px;font-weight:900;color:#0a2a5a"><span id="points">0</span> Points</div><button onclick="addPoints(10)" style="background:#0a2a5a;color:#fff;border:none;padding:10px 14px;border-radius:20px;font-weight:900">+ Wash (10)</button></div>
+      <div class="service"><img src="bedding.jpg"><div class="txt"><h3>BED LINEN SERVICE</h3><p>Fresh, clean bed linen • Sheets • Duvets • Pillows<br>Sleep fresh tonight.</p></div></div>
+    </div>
+
+    <div class="hours" style="margin-top:12px"><h3>TRADING HOURS</h3><p>Mon-Sat 07h00-18h00 • Sun & Holidays 08h00-14h00</p><div class="btn-row"><a class="btn btn-call" href="tel:+27793781174">📞 CALL NOW<br>079 378 1174</a><a class="btn btn-wa" href="https://wa.me/27793781174">💬 WHATSAPP</a></div></div>
+    <div class="footer">The LAUNDRY ROOM • Clean • Fresh • Care • 079 378 1174</div>
+  </div>
 </div>
-<a class="sticky-wa" href="https://wa.me/27793781174?text=Hi!%20I%20want%20to%20book%20a%20wash">💬 BOOK A WASH NOW — MUSINA</a>
-<script>
-let points = localStorage.getItem('laundryPoints') || 0;
-document.getElementById('points').innerText = points;
-function addPoints(n){ points = Number(points)+n; localStorage.setItem('laundryPoints', points); document.getElementById('points').innerText = points; alert('Well done! You now have '+points+' points!'); }
-</script>
+<a class="sticky" href="https://wa.me/27793781174?text=Hi!%20I%20want%20to%20book%20a%20wash">💬 BOOK A WASH NOW — MUSINA</a>
+<script>let points=localStorage.getItem('laundryPoints')||0;document.getElementById('points').innerText=points;function addPoints(n){points=Number(points)+n;localStorage.setItem('laundryPoints',points);document.getElementById('points').innerText=points;}</script>
 </body>
 </html>
