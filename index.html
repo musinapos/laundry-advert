@@ -7,76 +7,70 @@
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
-body{
-  background:url('nature.jpg') center/cover fixed;
-  background-color:#1a3a2a;
-}
-.poster{max-width:540px;margin:0 auto;padding:0 14px 100px}
-
-/* TOP REPEATING TEXT - SLOW SCROLL */
-.top-scroll{overflow:hidden;white-space:nowrap;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);border-bottom:1px solid rgba(201,162,39,.6);padding:10px 0;margin:0 -14px}
-.top-scroll span{display:inline-block;animation:scroll 22s linear infinite;color:#ffdd55;font-family:'Bebas Neue',sans-serif;font-size:19px;letter-spacing:2px;padding-left:100%}
+body{background:url('nature.jpg') center/cover fixed;background-color:#1a3a2a}
+.poster{max-width:540px;margin:0 auto;padding:0 10px 90px}
+.top-scroll{overflow:hidden;white-space:nowrap;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);border-bottom:1px solid rgba(201,162,39,.6);padding:6px 0;margin:0 -10px}
+.top-scroll span{display:inline-block;animation:scroll 22s linear infinite;color:#ffdd55;font-family:'Bebas Neue',sans-serif;font-size:16px;letter-spacing:2px;padding-left:100%}
 @keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-100%)}}
-
-.logo-top{text-align:center;padding:16px 0 8px}
-.logo-top img{width:170px;height:170px;border-radius:50%;border:4px solid #c9a227;object-fit:cover;box-shadow:0 12px 30px rgba(0,0,0,.5);background:#fff}
-.logo-top h1{font-family:'Bebas Neue',sans-serif;font-size:42px;color:#fff;letter-spacing:2px;margin-top:8px;text-shadow:0 2px 10px rgba(0,0,0,.8)}
-.logo-top p{color:#ffdd55;font-weight:900;letter-spacing:3px;font-size:13px}
-
-.slogan{text-align:center;color:#fff;font-family:'Bebas Neue',sans-serif;font-size:32px;letter-spacing:1px;margin:12px 0;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+.logo-top{text-align:center;padding:8px 0 2px}
+.logo-top img{width:145px;height:145px;border-radius:50%;border:3px solid #c9a227;object-fit:cover;box-shadow:0 4px 10px rgba(0,0,0,.25);background:#fff}
+.logo-top h1{font-family:'Bebas Neue',sans-serif;font-size:34px;color:#fff;letter-spacing:2px;margin-top:2px;text-shadow:0 1px 6px rgba(0,0,0,.8)}
+.logo-top p{color:#ffdd55;font-weight:900;letter-spacing:3px;font-size:11px}
+.slogan{text-align:center;color:#fff;font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:1px;margin:4px 0;text-shadow:0 1px 6px rgba(0,0,0,.8)}
 .slogan b{color:#ffdd55}
-
-/* GLASSY CLASSY CARDS - VISIBLE BUT CLASSY */
-.glass{background:rgba(255,255,255,.18);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(201,162,39,.7);border-radius:22px;box-shadow:0 12px 30px rgba(0,0,0,.35);overflow:hidden}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
-.service img{width:100%;height:150px;object-fit:cover;display:block}
-.service .txt{padding:12px 8px;text-align:center}
-.service .txt h3{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.7)}
-.service .txt p{font-size:11px;color:#f0f0f0;line-height:1.4}
-.price{display:inline-block;margin-top:6px;background:rgba(255,221,85,.95);color:#0a2a5a;font-weight:900;font-size:12px;padding:5px 12px;border-radius:20px}
-
-.pickup{display:block;background:linear-gradient(#ffe45c,#c9a227);color:#0a2a5a;text-align:center;padding:18px;border-radius:35px;font-weight:900;font-size:19px;text-decoration:none;margin:14px 0;box-shadow:0 10px 25px rgba(0,0,0,.45);border:2px solid #fff}
-.info{padding:16px;text-align:center;color:#fff}
-.info h3{font-family:'Bebas Neue',sans-serif;color:#ffdd55;font-size:20px;letter-spacing:1px}
-.info img.qr{width:105px;height:105px;background:#fff;padding:6px;border-radius:12px;margin:8px 0}
-.hours{padding:18px;text-align:center;color:#fff}
-.hours h3{color:#ffdd55;font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:2px}
-.hours p{font-weight:700;margin:8px 0;font-size:13px}
-.btn-row{display:flex;gap:10px;margin-top:10px}
-.btn{flex:1;display:block;text-align:center;padding:14px;border-radius:30px;font-weight:900;text-decoration:none;border:2px solid rgba(255,255,255,.8);color:#fff;background:rgba(0,0,0,.35)}
+.glass{background:rgba(255,255,255,.18);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(201,162,39,.7);border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.3);overflow:hidden}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.service img{width:100%;height:170px;object-fit:cover;display:block}
+.service .txt{padding:4px 4px 6px;text-align:center;line-height:1.1}
+.service .txt h3{font-family:'Bebas Neue',sans-serif;font-size:17px;letter-spacing:1px;color:#fff;margin:0}
+.service .txt p{font-size:10px;color:#f0f0f0;margin:1px 0}
+.price{display:inline-block;margin-top:2px;background:#ffdd55;color:#0a2a5a;font-weight:900;font-size:11px;padding:3px 9px;border-radius:20px}
+.pickup{display:block;background:linear-gradient(#ffe45c,#c9a227);color:#0a2a5a;text-align:center;padding:13px;border-radius:35px;font-weight:900;font-size:17px;text-decoration:none;margin:8px 0;box-shadow:0 8px 18px rgba(0,0,0,.4);border:2px solid #fff}
+.info{padding:10px;text-align:center;color:#fff}
+.info h3{font-family:'Bebas Neue',sans-serif;color:#ffdd55;font-size:18px;letter-spacing:1px}
+.info img.qr{width:90px;height:90px;background:#fff;padding:5px;border-radius:10px;margin:4px 0}
+.pay-row{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+.pay{flex:1;min-width:60px;background:rgba(255,255,255,.95);color:#0a2a5a;font-weight:900;font-size:11px;padding:8px 3px;border-radius:12px;text-align:center;border:1px solid #c9a227}
+.points-box{background:#0a2a5a;border-radius:12px;padding:8px;margin-top:6px;text-align:left;border:1px solid #c9a227}
+.points-box b{color:#ffdd55;font-size:12px}
+.points-box p{font-size:10px;color:#fff;line-height:1.4}
+.points-num{font-size:26px;font-weight:900;color:#0a2a5a;text-align:center;margin:4px 0}
+.points-btn{background:#0a2a5a;color:#fff;border:none;padding:7px 10px;border-radius:20px;font-weight:900;font-size:11px;margin:2px}
+/* LOYALTY CLIENTS */
+.loyal-row{display:flex;gap:6px;justify-content:center;margin:8px 0;flex-wrap:wrap}
+.loyal{flex:1;min-width:78px;background:rgba(255,255,255,.95);border-radius:14px;padding:8px 4px;text-align:center;border:1px solid #c9a227}
+.loyal b{font-size:20px;color:#0a2a5a}
+.loyal span{font-size:10px;font-weight:900;color:#0a2a5a;display:block;line-height:1.2}
+/* VOUCHER */
+.voucher{background:linear-gradient(135deg,#ffe45c,#c9a227);border-radius:14px;padding:10px;margin-top:8px;color:#0a2a5a;text-align:center;border:2px dashed #0a2a5a}
+.voucher h4{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1px}
+.voucher p{font-size:11px;font-weight:700;line-height:1.4}
+.voucher-btn{display:inline-block;margin-top:6px;background:#0a2a5a;color:#fff;padding:9px 16px;border-radius:25px;font-weight:900;font-size:12px;text-decoration:none}
+.hours{padding:12px;text-align:center;color:#fff}
+.hours h3{color:#ffdd55;font-family:'Bebas Neue',sans-serif;font-size:21px;letter-spacing:2px}
+.hours p{font-weight:700;margin:4px 0;font-size:12px}
+.btn-row{display:flex;gap:8px;margin-top:6px}
+.btn{flex:1;display:block;text-align:center;padding:11px;border-radius:30px;font-weight:900;text-decoration:none;border:2px solid rgba(255,255,255,.8);color:#fff;background:rgba(0,0,0,.35);font-size:13px}
 .btn-wa{background:#25D366}
-.footer{text-align:center;color:#fff;font-weight:700;font-size:12px;padding:12px;opacity:.9}
-.sticky{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);width:calc(100% - 28px);max-width:512px;background:linear-gradient(#2be36b,#25D366);color:#fff;text-align:center;padding:18px;border-radius:35px;font-weight:900;text-decoration:none;box-shadow:0 12px 28px rgba(0,0,0,.5);border:2px solid #fff;z-index:99}
+.footer{text-align:center;color:#fff;font-weight:700;font-size:11px;padding:8px}
+.sticky{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);width:calc(100% - 20px);max-width:520px;background:linear-gradient(#2be36b,#25D366);color:#fff;text-align:center;padding:14px;border-radius:35px;font-weight:900;text-decoration:none;box-shadow:0 10px 22px rgba(0,0,0,.5);border:2px solid #fff;z-index:99}
 </style>
 </head>
 <body>
 <div class="poster">
-
-  <!-- CLEAN FRESH CARE - REPEATING SLOWLY ON TOP -->
-  <div class="top-scroll"><span>CLEAN • FRESH • CARE • FOCUSED ON GIVING YOU PERFECT SERVICE • CLEAN • FRESH • CARE • FOCUSED ON GIVING YOU PERFECT SERVICE • CLEAN • FRESH • CARE •</span></div>
-
+  <div class="top-scroll"><span>CLEAN • FRESH • CARE • FOCUSED ON GIVING YOU PERFECT SERVICE • CLEAN • FRESH • CARE • FOCUSED ON GIVING YOU PERFECT SERVICE •</span></div>
   <div class="logo-top"><img src="laundry-logo.jpg"><h1>THE LAUNDRY ROOM</h1><p>FRESH • CLEAN • CLASSY</p></div>
-
-  <!-- NEW SLOGAN - YOU SAID THIS ONE -->
   <div class="slogan">DROP IT DIRTY.<br><b>PICK IT UP CLEAN.</b></div>
-
   <a class="pickup" href="https://wa.me/27793781174?text=Hi!%20PICK%20MY%20LAUNDRY%20UP!">🚚 PICK MY LAUNDRY UP — NOW</a>
-
   <div class="grid2">
-    <div class="glass service"><img src="wash-fold.jpg"><div class="txt"><h3>WASH, DRY & FOLD</h3><p>Drop it dirty. Pick it fresh.</p><span class="price">From R85 / Load</span></div></div>
+    <div class="glass service"><img src="wash-fold.jpg"><div class="txt"><h3>WASH, DRY & FOLD</h3><p>Drop it dirty. Pick it fresh.</p><span class="price">R85 / Load</span></div></div>
     <div class="glass service"><img src="ironing.jpg"><div class="txt"><h3>IRONING</h3><p>Sharp. Crisp. No wrinkles.</p><span class="price">From R45</span></div></div>
-    <div class="glass service"><img src="takkie.jpg"><div class="txt"><h3>TAKKIE WASH</h3><p>Your kicks, brand new again.</p><span class="price">From R120 / Pair</span></div></div>
+    <div class="glass service"><img src="takkie.jpg"><div class="txt"><h3>TAKKIE WASH</h3><p>Your kicks, brand new.</p><span class="price">R120 / Pair</span></div></div>
     <div class="glass service"><img src="cleaning.jpg"><div class="txt"><h3>CLEANING</h3><p>We clean. You chill.</p><span class="price">Get Quote</span></div></div>
   </div>
 
-  <div class="grid2">
-    <div class="glass info"><h3>LOCATION & QR</h3><a href="https://wa.me/27793781174"><img class="qr" src="qr.jpg"></a><p><b>Scan to Chat</b><br>📍 MUSINA, LIMPOPO</p></div>
-    <div class="glass info"><h3>BED LINEN</h3><img src="bedding.jpg" style="width:100%;height:110px;object-fit:cover;border-radius:12px;margin:8px 0"><p>Sleep fresh tonight.</p><span class="price">From R150</span></div>
-  </div>
-
-  <div class="glass hours"><h3>TRADING HOURS</h3><p>Mon-Sat 07h00-18h00 • Sun 08h00-14h00</p><div class="btn-row"><a class="btn" href="tel:+27793781174">📞 079 378 1174</a><a class="btn btn-wa" href="https://wa.me/27793781174">💬 WHATSAPP</a></div></div>
-  <div class="footer">The LAUNDRY ROOM • Clean • Fresh • Care • Musina</div>
-</div>
-<a class="sticky" href="https://wa.me/27793781174?text=Hi!%20I%20want%20to%20book%20a%20wash">💬 BOOK A WASH NOW — MUSINA</a>
-</body>
-</html>
+  <!-- LOYALTY CLIENTS CARD -->
+  <div class="glass info"><h3>⭐ OUR LOYALTY CLIENTS ⭐</h3>
+    <p style="font-size:11px;margin-top:2px">Thank you Musina for trusting us!</p>
+    <div class="loyal-row">
+      <div class="loyal">
