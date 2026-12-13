@@ -73,4 +73,39 @@ body{background:url('nature.jpg') center/cover fixed;background-color:#1a3a2a}
   <div class="glass info"><h3>⭐ OUR LOYALTY CLIENTS ⭐</h3>
     <p style="font-size:11px;margin-top:2px">Thank you Musina for trusting us!</p>
     <div class="loyal-row">
-      <div class="loyal">
+      <div class="loyal"><b>250+</b><span>HAPPY CLIENTS</span></div>
+      <div class="loyal"><b>120+</b><span>LOYALTY MEMBERS</span></div>
+      <div class="loyal"><b>5.0 ★</b><span>CLIENT RATING</span></div>
+    </div>
+    <p style="font-size:11px">🏆 <b>Top Loyalty Clients:</b> Thandi • Matome • Precious • Khomotso • Maria</p>
+    <p style="font-size:10px;margin-top:3px">Join Loyalty — Every Wash Earns You Points!</p>
+  </div>
+
+  <!-- WASH & FREE MEAL VOUCHER CARD -->
+  <div class="glass info" style="margin-top:10px"><h3>🎉 WASH & EARN — FREE MEAL VOUCHER 🎉</h3>
+    <div class="points-box"><b>HOW IT WORKS:</b><p>1 Wash = 10 Points<br>1 Wash + Iron = 15 Points<br><b>100 Points = FREE MEAL VOUCHER!</b></p></div>
+    <div class="points-num"><span id="points">0</span> Points</div>
+    <button class="points-btn" onclick="addPoints(10)">+ Wash (10)</button>
+    <button class="points-btn" onclick="addPoints(15)">+ Wash+Iron (15)</button>
+    <div class="voucher">
+      <h4>🍗 FREE MEAL VOUCHER 🍔</h4>
+      <p>Use Your 100 Points To Purchase<br><b>FREE MEAL VOUCHER</b><br>🍗 Nando's • 🍔 McDonald's • 🍗 Galito's<br>Pick Your Favourite!</p>
+      <a class="voucher-btn" href="https://wa.me/27793781174?text=Hi!%20I%20want%20to%20claim%20my%20FREE%20MEAL%20VOUCHER%20with%20my%20points!">🎁 CLAIM MY FREE VOUCHER</a>
+    </div>
+    <p style="font-size:10px;margin-top:6px">Points = Purchase Free Voucher Meal • No Expiry • Only At The Laundry Room</p>
+  </div>
+
+  <div class="glass info" style="margin-top:10px"><h3>WE ACCEPT</h3><div class="pay-row"><div class="pay">💵<br>CASH</div><div class="pay">💳<br>CARD</div><div class="pay">🏦<br>EFT</div><div class="pay">📱<br>SNAPSCAN</div><div class="pay">⚡<br>PAYSHAP</div></div><p style="font-size:11px;margin-top:4px">VISA • Mastercard • Capitec Pay • EFT • Cash</p></div>
+
+  <div class="grid2" style="margin-top:10px">
+    <div class="glass info"><h3>SCAN TO CHAT</h3><a href="https://wa.me/27793781174"><img class="qr" src="qr.jpg"></a><p style="font-size:11px">📍 MUSINA<br>Mon-Sat 07h00-18h00<br>Sun 08h00-14h00</p></div>
+    <div class="glass info"><h3>BED LINEN</h3><img src="bedding.jpg" style="width:100%;height:170px;object-fit:cover;border-radius:14px;margin:4px 0"><p style="font-size:11px">Sleep fresh tonight.</p><span class="price">From R150</span></div>
+  </div>
+
+  <div class="glass hours" style="margin-top:10px"><h3>TRADING HOURS</h3><p>Mon-Sat 07h00-18h00 • Sun 08h00-14h00</p><div class="btn-row"><a class="btn" href="tel:+27793781174">📞 079 378 1174</a><a class="btn btn-wa" href="https://wa.me/27793781174">💬 WHATSAPP</a></div></div>
+  <div class="footer">THE LAUNDRY ROOM • Clean • Fresh • Care • Musina</div>
+</div>
+<a class="sticky" href="https://wa.me/27793781174?text=Hi!%20I%20want%20to%20book%20a%20wash">💬 BOOK A WASH NOW — MUSINA</a>
+<script>let points=localStorage.getItem('laundryPoints')||0;document.getElementById('points').innerText=points;function addPoints(n){points=Number(points)+n;localStorage.setItem('laundryPoints',points);document.getElementById('points').innerText=points;if(points>=100){alert('🎉 YOU HAVE '+points+' POINTS! You can now CLAIM your FREE MEAL VOUCHER at Nando\'s / McD / Galito\'s!')}else{alert('Well done! You now have '+points+' points! 100 = FREE Meal Voucher!');}}</script>
+</body>
+</html>
